@@ -552,6 +552,9 @@ ul,ol{ margin:0; padding:0; list-style:none; }
   padding-top:1.6rem; border-top:1px solid rgba(236,228,214,.09);
   font-size:.76rem; color:var(--txt-faint); max-width:70ch;
 }
+.foot__credit{ margin-top:-1.4rem; font-size:.76rem; color:var(--txt-faint); }
+.foot__credit a{ color:inherit; transition:color .3s; }
+.foot__credit a:hover{ color:var(--gold-300); }
 
 /* ── scroll reveals ─────────────────────────────────────── */
 .reveal, .stagger > *{
